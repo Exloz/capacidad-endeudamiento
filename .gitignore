@@ -1,0 +1,32 @@
+# Compilados binarios de Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Binarios principales (ej. bootstrap para AWS Lambda)
+bootstrap
+
+# Archivos de test binarios
+*.test
+
+# Salidas de compilación
+*.out
+
+# Dependencias descargadas
+vendor/
+
+# Archivos de módulos de Go cacheados
+go.sum
+
+# Archivos temporales de editores
+*.swp
+*.swo
+*~
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
